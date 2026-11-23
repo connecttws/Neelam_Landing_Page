@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { CalendarCheck, Play, Sparkles, CheckCircle2 } from "lucide-react";
+import Image from "next/image";
 import { useState } from "react";
 
 interface HeroSectionProps {
@@ -74,8 +75,16 @@ export default function HeroSection({ onOpenBooking }: HeroSectionProps) {
               />
             ) : (
               <div className="relative w-full h-full flex flex-col items-center justify-center text-center p-6 bg-gradient-to-br from-[#063b2c] via-[#04281e] to-[#021812]">
+                {/* Background Coach Photo subtle overlay for real VSL video appearance */}
+                <Image
+                  src="/images/dr-neelam-1411x1536.webp"
+                  alt="Dt. Neelam VSL Video"
+                  fill
+                  className="object-cover object-top opacity-20 pointer-events-none"
+                />
+
                 {/* Decorative Medical Graphic Grid in Video Background */}
-                <div className="absolute inset-0 opacity-15 bg-[radial-gradient(#10b981_1.5px,transparent_1.5px)] [background-size:24px_24px]"></div>
+                <div className="absolute inset-0 opacity-20 bg-[radial-gradient(#10b981_1.5px,transparent_1.5px)] [background-size:24px_24px] pointer-events-none"></div>
 
                 {/* VSL Center Content */}
                 <div className="relative z-10 flex flex-col items-center">
@@ -97,8 +106,8 @@ export default function HeroSection({ onOpenBooking }: HeroSectionProps) {
                     <h3 className="text-white text-base sm:text-xl font-bold tracking-tight">
                       Why Your HbA1c Is Stuck &amp; How To Reverse It Naturally
                     </h3>
-                    <p className="text-xs sm:text-sm text-emerald-100/70 mt-1 max-w-md mx-auto">
-                      Watch Dt. Neelam break down the exact 3-step physiology method (5 Min Watch)
+                    <p className="text-xs sm:text-sm text-emerald-100/80 mt-1 max-w-md mx-auto leading-relaxed">
+                      Watch Dt. Neelam breaks down the exact 3-step clinical physiology procedure to bring your HbA1c back to normal without starving (5 Min Watch)
                     </p>
                   </div>
                 </div>

@@ -29,7 +29,7 @@ const steps = [
     name: "Personalise",
     headline: "You get a plan built around your own food, with no starving.",
     details:
-      "No generic salads or skipping rotis. You receive a structured, enjoyable nutrition plan tailored to your household meals, culture, and according to your metabolic needs.",
+      "No generic salads or skipping rotis. You receive a structured, enjoyable nutritional plan tailored to your household meals, culture, and according to your metabolic needs.",
     icon: Sparkles,
     badge: "Step 2 - Action",
   },

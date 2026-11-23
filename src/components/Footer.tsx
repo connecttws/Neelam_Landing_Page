@@ -25,7 +25,7 @@ export default function Footer() {
           </h3>
 
           <p className="text-sm font-semibold text-emerald-300 uppercase tracking-widest mt-1 mb-3">
-            Master’s in Medical Physiology • Diabetes and Weight Loss Expert
+            Master’s in Medical Physiology Diabetes and Weight Loss Expert
           </p>
 
           <p className="text-sm text-emerald-100/75 leading-relaxed max-w-xl">
@@ -55,7 +55,7 @@ export default function Footer() {
         {/* Medical & Nutritional Disclaimer */}
         <div className="pt-8 border-t border-emerald-800/50 max-w-4xl mx-auto text-center space-y-4">
           <p className="text-xs text-emerald-200/50 leading-relaxed">
-            <strong>Medical Disclaimer:</strong> The nutritional plans and guidance provided by Dt. Neelam (EFITBITE) are based on clinical nutrition, lifestyle adjustments, and medical physiology principles. This program works alongside your physician&rsquo;s treatment, not in place of it. Never discontinue or adjust prescription diabetes medication without consulting your doctor. Results may vary depending on individual physiological responsiveness and consistency.
+            <strong>Medical Disclaimer:</strong> The nutritional plans and guidance provided by Dt. Neelam (EFITBITE) are based on clinical nutrition, lifestyle adjustments, and medical physiology principles. This program works alongside your physician&rsquo;s treatment, not in place of it. Never discontinue or adjust prescribed medication diabetes without consulting your doctor. Results may vary depending on individual physiological responsiveness and consistency.
           </p>
 
           <p className="text-xs text-emerald-200/60">
