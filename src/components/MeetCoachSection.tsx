@@ -5,6 +5,7 @@ import {
   GraduationCap, 
   Award, 
   Clock, 
+  BookOpen,
   CalendarCheck, 
   HeartHandshake,
   Quote,
@@ -136,8 +137,8 @@ export default function MeetCoachSection({ onOpenBooking }: MeetCoachSectionProp
               Diabetes and Weight Loss Expert
             </h3>
 
-            {/* 3 Core Qualifications Grid */}
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 my-6">
+            {/* 4 Core Qualifications Grid */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 my-6">
               <div className="bg-white/5 border border-white/10 rounded-2xl p-4 text-center sm:text-left flex flex-col justify-center">
                 <div className="w-9 h-9 rounded-xl bg-primary/20 text-emerald-300 flex items-center justify-center mb-2 mx-auto sm:mx-0">
                   <GraduationCap className="w-5 h-5" />
@@ -160,6 +161,14 @@ export default function MeetCoachSection({ onOpenBooking }: MeetCoachSectionProp
                 </div>
                 <div className="text-sm font-bold text-white">⏳ 10 Years</div>
                 <div className="text-xs text-white/70 mt-0.5">Clinical Experience</div>
+              </div>
+
+              <div className="bg-white/5 border border-white/10 rounded-2xl p-4 text-center sm:text-left flex flex-col justify-center">
+                <div className="w-9 h-9 rounded-xl bg-primary/20 text-emerald-300 flex items-center justify-center mb-2 mx-auto sm:mx-0">
+                  <BookOpen className="w-5 h-5" />
+                </div>
+                <div className="text-sm font-bold text-white">📚 Published Research</div>
+                <div className="text-xs text-white/70 mt-0.5">Diabetes &amp; Metabolism</div>
               </div>
             </div>
 
