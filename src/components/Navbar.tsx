@@ -46,13 +46,13 @@ export default function Navbar({ onOpenBooking }: NavbarProps) {
           </div>
           <div className="hidden sm:flex flex-col border-l border-emerald-900/15 pl-2.5 sm:pl-3 justify-center">
             <span className="text-sm sm:text-base font-bold tracking-tight text-secondary font-heading leading-tight flex items-center gap-1.5">
-              D.t Neelam
+              Dt. Neelam
               <span className="inline-flex items-center justify-center text-[9px] font-semibold bg-emerald-100 text-emerald-800 px-1.5 py-0.5 rounded-full border border-emerald-200">
                 M.Sc
               </span>
             </span>
             <span className="text-[8.5px] sm:text-[9.5px] text-foreground/75 tracking-wider uppercase font-semibold mt-0.5 leading-snug">
-              Medical Physiology &bull;<br />
+              Medical Physiology •<br />
               Weight Loss &amp; Diabetes Expert
             </span>
           </div>
@@ -64,7 +64,7 @@ export default function Navbar({ onOpenBooking }: NavbarProps) {
             href="#sound-familiar"
             className="hover:text-primary transition-colors py-1"
           >
-            Sound Familiar?
+            Sounds Familiar?
           </a>
           <a
             href="#why-it-happens"
@@ -73,16 +73,16 @@ export default function Navbar({ onOpenBooking }: NavbarProps) {
             Why It Happens
           </a>
           <a
-            href="#the-method"
+            href="#the-procedure"
             className="hover:text-primary transition-colors py-1"
           >
-            The 3-Step Method
+            The 3-Step Procedure
           </a>
           <a
             href="#meet-coach"
             className="hover:text-primary transition-colors py-1"
           >
-            Meet D.t Neelam
+            Meet Dt. Neelam
           </a>
           <a
             href="#faq"

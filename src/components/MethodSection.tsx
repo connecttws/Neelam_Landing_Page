@@ -20,18 +20,18 @@ const steps = [
     name: "Understand",
     headline: "We study your reports, routine and eating habits.",
     details:
-      "We deep-dive into your recent blood work, medical history, stress triggers, work routine, and current eating habits to identify what truly spikes your glucose.",
+      "We deep-dive into your recent blood work, medical history, stress triggering factors, work routine, and current eating habits to identify what truly spikes your glucose.",
     icon: FileSearch,
-    badge: "Step 1 &bull; Diagnosis",
+    badge: "Step 1 - Diagnosis",
   },
   {
     stepNumber: "02",
     name: "Personalise",
     headline: "You get a plan built around your own food, with no starving.",
     details:
-      "No generic salads or skipping rotis. You receive a structured, enjoyable nutrition plan tailored to your household meals, culture, and exact body metabolism.",
+      "No generic salads or skipping rotis. You receive a structured, enjoyable nutrition plan tailored to your household meals, culture, and according to your metabolic needs.",
     icon: Sparkles,
-    badge: "Step 2 &bull; Action",
+    badge: "Step 2 - Action",
   },
   {
     stepNumber: "03",
@@ -40,13 +40,13 @@ const steps = [
     details:
       "You are never left alone. Weekly WhatsApp check-ins and direct adjustments ensure steady progress until your HbA1c reaches normal numbers.",
     icon: TrendingDown,
-    badge: "Step 3 &bull; Reversal",
+    badge: "Step 3 - Reversal",
   },
 ];
 
 export default function MethodSection({ onOpenBooking }: MethodSectionProps) {
   return (
-    <section id="the-method" className="py-14 sm:py-20 md:py-24 bg-secondary text-white relative overflow-hidden">
+    <section id="the-procedure" className="py-14 sm:py-20 md:py-24 bg-secondary text-white relative overflow-hidden">
       {/* Background Decor */}
       <div className="absolute top-0 right-0 w-full h-full bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-emerald-700/20 via-transparent to-transparent opacity-60 pointer-events-none"></div>
 
@@ -58,13 +58,13 @@ export default function MethodSection({ onOpenBooking }: MethodSectionProps) {
           </span>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white font-heading">
-            THE METHOD <span className="text-emerald-400">(3 Steps)</span>
+            THE PROCEDURE <span className="text-emerald-400">(3 Steps)</span>
           </h2>
 
           <div className="h-1.5 w-20 bg-primary rounded-full mx-auto my-4"></div>
 
           <p className="text-base sm:text-lg text-emerald-100/85 leading-relaxed max-w-2xl mx-auto">
-            A structured, clinical physiology approach designed to bring your HbA1c back to normal without disruptions, starvation, or giving up your staple foods.
+            A structured, physiological based clinical approach to help bring your HbA1c back to normal without disruptions, starvation, or giving up your staple foods.
           </p>
         </div>
 
@@ -131,7 +131,7 @@ export default function MethodSection({ onOpenBooking }: MethodSectionProps) {
             <ArrowRight className="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" />
           </button>
           <p className="text-xs sm:text-sm text-emerald-200/70">
-            No obligation &bull; Understand your exact physiology triggers in 20 minutes
+            No obligation • Understand your exact physiological, emotional and mental triggers in 20 min
           </p>
         </div>
       </div>

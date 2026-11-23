@@ -25,26 +25,26 @@ export default function Footer() {
           </h3>
 
           <p className="text-sm font-semibold text-emerald-300 uppercase tracking-widest mt-1 mb-3">
-            Master’s in Medical Physiology &bull; Diabetes and Weight Loss Expert
+            Master’s in Medical Physiology • Diabetes and Weight Loss Expert
           </p>
 
           <p className="text-sm text-emerald-100/75 leading-relaxed max-w-xl">
-            Helping busy individuals reverse HbA1c 7.5+ back to normal through clinical physiology, personalized nutrition, and zero starvation.
+            Helping busy individuals reverse HbA1c back to normal through clinical physiology, personalized nutrition, and zero starvation.
           </p>
 
           {/* Quick Nav Links */}
           <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 mt-6 text-xs sm:text-sm font-semibold text-white/80">
             <a href="#sound-familiar" className="hover:text-emerald-300 transition-colors">
-              Sound Familiar?
+              Sounds Familiar?
             </a>
             <a href="#why-it-happens" className="hover:text-emerald-300 transition-colors">
               Why It Happens
             </a>
-            <a href="#the-method" className="hover:text-emerald-300 transition-colors">
-              The 3-Step Method
+            <a href="#the-procedure" className="hover:text-emerald-300 transition-colors">
+              The 3-Step Procedure
             </a>
             <a href="#meet-coach" className="hover:text-emerald-300 transition-colors">
-              Meet D.t Neelam
+              Meet Dt. Neelam
             </a>
             <a href="#faq" className="hover:text-emerald-300 transition-colors">
               FAQ
@@ -59,7 +59,7 @@ export default function Footer() {
           </p>
 
           <p className="text-xs text-emerald-200/60">
-            &copy; {currentYear} EFITBITE &bull; Dt. Neelam Diabetes &amp; Weight Loss Care. All rights reserved.
+            &copy; {currentYear} EFITBITE • Dt. Neelam Diabetes &amp; Weight Loss Care. All rights reserved.
           </p>
         </div>
       </div>

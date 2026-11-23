@@ -12,7 +12,7 @@ export default function TrustStrip() {
     "Personalised Plan (No Starving)",
     "Reverse HbA1c Safely",
     "Online Consultation From Home",
-    "Alongside Your Doctor's Treatment",
+    "Alongside Your Prescribed Medication",
     "Keep Eating Your Favourite Roti",
   ];
 

@@ -43,7 +43,7 @@ export default function MeetCoachSection({ onOpenBooking }: MeetCoachSectionProp
                 <div className="relative w-full h-full">
                   <Image
                     src="/images/dr-neelam-1411x1536.webp"
-                    alt="D.t Neelam - Diabetes & Weight Loss Expert"
+                    alt="Dt. Neelam - Diabetes & Weight Loss Expert"
                     fill
                     className="object-cover object-top"
                     onError={() => setImageError(true)}
@@ -57,7 +57,7 @@ export default function MeetCoachSection({ onOpenBooking }: MeetCoachSectionProp
                     <div className="flex items-center justify-between">
                       <div>
                         <h4 className="text-lg font-bold text-white font-heading">
-                          D.t Neelam
+                          Dt. Neelam
                         </h4>
                         <p className="text-xs text-emerald-300 font-medium">
                           Master&rsquo;s in Medical Physiology
@@ -87,7 +87,7 @@ export default function MeetCoachSection({ onOpenBooking }: MeetCoachSectionProp
                       Medical Physiology
                     </span>
                     <h4 className="text-3xl font-extrabold text-white mt-3 font-heading">
-                      D.t Neelam
+                      Dt. Neelam
                     </h4>
                     <p className="text-emerald-200/90 text-sm mt-1 font-semibold">
                       Diabetes &amp; Weight Loss Specialist
@@ -129,7 +129,7 @@ export default function MeetCoachSection({ onOpenBooking }: MeetCoachSectionProp
             </div>
 
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-white font-heading">
-              MEET D.t NEELAM
+              MEET Dt. NEELAM
             </h2>
 
             <h3 className="text-lg sm:text-2xl font-bold text-emerald-300 tracking-wide mt-2 mb-6">
@@ -170,12 +170,12 @@ export default function MeetCoachSection({ onOpenBooking }: MeetCoachSectionProp
                 &ldquo;I don’t hand out diet charts. I understand your body first, then build your plan.&rdquo;
               </p>
               <div className="mt-2 text-xs font-semibold text-emerald-400">
-                &mdash; D.t Neelam, M.Sc Medical Physiology
+                &mdash; Dt. Neelam, M.Sc Medical Physiology
               </div>
             </div>
 
             <p className="text-sm sm:text-base text-white/80 leading-relaxed mb-8">
-              With a deep background in Medical Physiology, D.t Neelam bridges the gap between medical science and daily Indian eating habits. Instead of forcing you to cut out rotis or survive on bland salads, she identifies your metabolic roadblocks and designs a sustainable pathway to normal blood sugar.
+              With a deep background in Medical Physiology, Dt. Neelam bridges the gap between medical science and daily Indian eating habits. Instead of forcing you to cut out rotis or survive on bland salads, she identifies your metabolic roadblocks and designs a sustainable pathway to normal blood sugar.
             </p>
 
             {/* CTA Button */}

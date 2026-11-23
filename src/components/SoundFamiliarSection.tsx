@@ -70,13 +70,13 @@ export default function SoundFamiliarSection({ onOpenBooking }: SoundFamiliarSec
           </div>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-secondary font-heading">
-            Sound familiar?
+            Sounds familiar?
           </h2>
 
           <div className="h-1.5 w-20 bg-primary rounded-full mx-auto my-4"></div>
 
           <p className="text-base sm:text-lg text-foreground/75 leading-relaxed max-w-2xl mx-auto">
-            If you have been struggling with persistent blood sugar, you are not alone. And more importantly, <strong className="text-secondary font-semibold">it is not your lack of willpower.</strong>
+            If you have been struggling with persistent elevated blood sugar, you are not alone. And more importantly, <strong className="text-secondary font-semibold">it is not your lack of willpower.</strong>
           </p>
         </div>
 

@@ -137,9 +137,9 @@ export default function HeroSection({ onOpenBooking }: HeroSectionProps) {
                 <span className="w-2 h-2 rounded-full bg-red-600 animate-ping"></span>
                 Only 10 free consultation slots this week
               </span>
-              <span className="hidden sm:inline text-gray-300">&bull;</span>
+              <span className="hidden sm:inline text-gray-300">•</span>
               <span>Online from home</span>
-              <span className="hidden sm:inline text-gray-300">&bull;</span>
+              <span className="hidden sm:inline text-gray-300">•</span>
               <span>100% Confidential</span>
             </div>
           </motion.div>

@@ -45,7 +45,7 @@ export default function FinalCtaSection({ onOpenBooking }: FinalCtaSectionProps)
           </h2>
 
           <p className="mt-4 sm:mt-6 text-base sm:text-xl text-emerald-100/85 max-w-2xl mx-auto leading-relaxed">
-            Every week you wait is another week your organs stay exposed to high blood sugar. Get a tailored, science-backed roadmap built for your everyday food and lifestyle.
+            Every week you wait is another week your organs stay exposed to high blood sugar. Get a tailored, science-based roadmap built for your everyday food and lifestyle.
           </p>
 
           {/* 3 Quick Confidence Points */}

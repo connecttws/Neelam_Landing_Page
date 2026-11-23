@@ -9,13 +9,13 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Reverse Your HbA1c Back to Normal | Dt Neelam - Diabetes & Weight Loss Expert",
+  title: "Reverse Your HbA1c Back to Normal | Dt. Neelam - Diabetes & Weight Loss Expert",
   description:
-    "Reverse Your HbA1c of 7.5 or Above Back to Normal Without Starving or Giving Up Roti. 10+ Years of Experience in Medical Physiology & Clinical Nutrition.",
+    "Reverse Your HbA1c Back to Normal Without Starving or Giving Up Roti. 10+ Years of Experience in Medical Physiology & Clinical Nutrition.",
   keywords: [
     "HbA1c reversal",
     "Diabetes management",
-    "Dt Neelam",
+    "Dt. Neelam",
     "Medical Physiology",
     "Diabetic diet without starving",
     "Normalize blood sugar",

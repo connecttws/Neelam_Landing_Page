@@ -9,7 +9,9 @@ import {
   Sparkles, 
   CheckCircle2, 
   XCircle,
-  Stethoscope
+  Stethoscope,
+  Check,
+  X
 } from "lucide-react";
 
 const pillars = [
@@ -68,7 +70,7 @@ export default function WhyItHappensSection() {
           </div>
 
           <p className="mt-6 text-base sm:text-lg text-foreground/80 leading-relaxed max-w-2xl mx-auto">
-            Your sugar depends on how your body reacts to <strong className="text-secondary font-semibold">food, sleep, stress and routine</strong>. Dt Neelam studies all of this first, then builds your plan.
+            Your sugar depends on how your body reacts to <strong className="text-secondary font-semibold">food, sleep, stress and routine</strong>. Dt. Neelam studies all of this first, then builds your plan.
           </p>
         </div>
 
@@ -108,7 +110,7 @@ export default function WhyItHappensSection() {
         <div className="max-w-4xl mx-auto bg-white rounded-3xl p-6 sm:p-10 shadow-lg border border-black/5">
           <div className="text-center mb-8">
             <h3 className="text-xl sm:text-2xl font-extrabold text-secondary font-heading">
-              Why Generic Charts Fail &amp; Personalized Plans Win
+              Why Generic Diet Charts Fail &amp; Personalized Plans Win
             </h3>
             <p className="text-xs sm:text-sm text-foreground/70 mt-1">
               The difference between temporary starvation and lasting HbA1c reversal
@@ -124,45 +126,45 @@ export default function WhyItHappensSection() {
               </div>
               <ul className="space-y-3 text-sm text-foreground/80">
                 <li className="flex items-start gap-2">
-                  <span className="text-red-500 font-bold">&times;</span>
+                  <X className="w-4 h-4 text-red-500 shrink-0 mt-0.5" />
                   <span>Forces you to stop eating roti, rice, and favourite meals</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-red-500 font-bold">&times;</span>
+                  <X className="w-4 h-4 text-red-500 shrink-0 mt-0.5" />
                   <span>Extreme calorie restriction and constant hunger pangs</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-red-500 font-bold">&times;</span>
+                  <X className="w-4 h-4 text-red-500 shrink-0 mt-0.5" />
                   <span>Ignores sleep, high cortisol stress, and daily working hours</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-red-500 font-bold">&times;</span>
+                  <X className="w-4 h-4 text-red-500 shrink-0 mt-0.5" />
                   <span>Fails by week two; sugar spikes higher than before</span>
                 </li>
               </ul>
             </div>
 
-            {/* Dt Neelam's Plan */}
+            {/* Dt. Neelam's Plan */}
             <div className="p-6 rounded-2xl bg-emerald-50/60 border border-emerald-300">
               <div className="flex items-center gap-2 mb-4 text-emerald-800 font-bold">
                 <CheckCircle2 className="w-5 h-5 shrink-0 text-primary" />
-                <span className="text-base uppercase tracking-wide">Dt Neelam's Physiology Plan</span>
+                <span className="text-base uppercase tracking-wide">Dt. Neelam's Physiology Plan</span>
               </div>
               <ul className="space-y-3 text-sm text-foreground/90 font-medium">
                 <li className="flex items-start gap-2">
-                  <span className="text-primary font-bold">&check;</span>
+                  <Check className="w-4 h-4 text-primary shrink-0 mt-0.5" />
                   <span>Built around your existing home food—no starving or giving up roti</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-primary font-bold">&check;</span>
+                  <Check className="w-4 h-4 text-primary shrink-0 mt-0.5" />
                   <span>Aligns with your body's glucose response, sleep, and activity</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-primary font-bold">&check;</span>
-                  <span>Works safely alongside your doctor&rsquo;s current medications</span>
+                  <Check className="w-4 h-4 text-primary shrink-0 mt-0.5" />
+                  <span>Works safely alongside your prescribed medication</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-primary font-bold">&check;</span>
+                  <Check className="w-4 h-4 text-primary shrink-0 mt-0.5" />
                   <span>Weekly tracking and adjustments until HbA1c steadily normalizes</span>
                 </li>
               </ul>

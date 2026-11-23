@@ -25,7 +25,7 @@ export default function BookingModal({ isOpen, onClose }: BookingModalProps) {
     name: "",
     phone: "",
     email: "",
-    hba1c: "7.5 - 8.5",
+    hba1c: "Elevated (Above Normal)",
     preferredTime: "Morning (9 AM - 12 PM)",
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -61,7 +61,7 @@ export default function BookingModal({ isOpen, onClose }: BookingModalProps) {
       name: "",
       phone: "",
       email: "",
-      hba1c: "7.5 - 8.5",
+      hba1c: "Elevated (Above Normal)",
       preferredTime: "Morning (9 AM - 12 PM)",
     });
     onClose();
@@ -206,9 +206,9 @@ export default function BookingModal({ isOpen, onClose }: BookingModalProps) {
                     }
                     className="w-full pl-10 pr-4 py-3 bg-[#fdfbf7] border border-gray-200 focus:border-primary focus:bg-white focus:outline-none rounded-xl text-sm text-foreground transition"
                   >
-                    <option value="7.5 - 8.5">7.5 to 8.5 (Elevated)</option>
-                    <option value="8.5 - 10.0">8.5 to 10.0 (High)</option>
-                    <option value="10.0+">Above 10.0 (Very High)</option>
+                    <option value="Elevated (Above Normal)">Elevated (Above Normal)</option>
+                    <option value="High">High</option>
+                    <option value="Very High">Very High</option>
                     <option value="Not Sure">Not sure / Need advice</option>
                   </select>
                 </div>
@@ -255,7 +255,7 @@ export default function BookingModal({ isOpen, onClose }: BookingModalProps) {
 
               <div className="flex items-center justify-center gap-2 text-xs text-foreground/60 pt-1 font-medium">
                 <ShieldCheck className="w-4 h-4 text-primary" />
-                <span>Zero spam &bull; 100% confidential &bull; Online consultation</span>
+                <span>Zero spam • 100% confidential • Online consultation</span>
               </div>
             </form>
           ) : (

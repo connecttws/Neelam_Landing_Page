@@ -40,7 +40,7 @@ export default function WebsiteSection() {
               </p>
 
               <p className="text-sm sm:text-base text-foreground/75 leading-relaxed">
-                Learn more about our services, nutrition programs and expert guidance by D.t Neelam.
+                Learn more about our services, nutrition programs and expert guidance by Dt. Neelam.
               </p>
             </div>
 
@@ -58,7 +58,7 @@ export default function WebsiteSection() {
               </div>
 
               <span className="text-xs font-semibold text-emerald-800 uppercase tracking-widest mb-4">
-                Official Website &bull; efitbite.in
+                Official Website • efitbite.in
               </span>
 
               {/* External CTA Link */}
