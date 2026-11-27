@@ -148,7 +148,7 @@ export default function WhyItHappensSection() {
             <div className="p-6 rounded-2xl bg-emerald-50/60 border border-emerald-300">
               <div className="flex items-center gap-2 mb-4 text-emerald-800 font-bold">
                 <CheckCircle2 className="w-5 h-5 shrink-0 text-primary" />
-                <span className="text-base uppercase tracking-wide">Dt. Neelam's Physiology Plan</span>
+                <span className="text-base uppercase tracking-wide">Dt. Neelam's Physiology Based Plan</span>
               </div>
               <ul className="space-y-3 text-sm text-foreground/90 font-medium">
                 <li className="flex items-start gap-2">
